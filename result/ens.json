@@ -1,0 +1,51 @@
+[
+  {
+    "type": "fixed",
+    "parts": [
+      "Avion_modelo_3_ALA",
+      "Avion_modelo_3_ALA_HOJA"
+    ],
+    "details": {
+      "coincident_face_count": 7,
+      "contact_location": [
+        0.0,
+        -150.0,
+        -39.0
+      ],
+      "contact_normal": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    "description": "Constraint type: fixed. Affects parts: Avion_modelo_3_ALA and Avion_modelo_3_ALA_HOJA. This constraint rigidly connects the parts, preventing any relative motion between them. Number of coincident faces: 7."
+  },
+  {
+    "type": "prismatic",
+    "parts": [
+      "1Euro",
+      "Avion_modelo_3_FUSELAJE"
+    ],
+    "axis_direction": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "details": {
+      "face1": "Avion_modelo_3_FUSELAJE_Face_43",
+      "face2": "1Euro_Face_87",
+      "distance": 0.0,
+      "plane_normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "plane_location": [
+        0.0,
+        -1.0,
+        0.0666666666667
+      ]
+    },
+    "description": "Constraint type: prismatic. Affects parts: 1Euro and Avion_modelo_3_FUSELAJE. This constraint allows linear motion (translation) along a specific direction. Motion direction: [0.0, 1.0, 0.0]. Distance between contacting surfaces: 0.0."
+  }
+]

@@ -1,0 +1,15 @@
+conda install -c conda-forge pythonocc-core
+conda install -c conda-forge trimesh
+conda install -c conda-forge open3d
+
+conda install -c conda-forge pillow
+conda install -c conda-forge numpy
+conda install -c conda-forge tk
+
+pip install scipy
+conda install -c conda-forge imageio
+pip install fast-simplification
+pip install networkx
+
+
+pip install .\FBX2020.3.7\fbx-2020.3.7-cp310-none-win_amd64.whl
